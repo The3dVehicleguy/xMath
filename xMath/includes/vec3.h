@@ -176,73 +176,73 @@ namespace xMath
 
 		/**
 		 * @brief Zero vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> ZERO = TVector3<T>(T(0), T(0), T(0));
+		template<typename U>
+		static inline constexpr TVector3<U> ZERO = TVector3<U>(U(0), U(0), U(0));
 
 		/**
 		 * @brief One vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> ONE = TVector3(T(1), T(1), T(1));
+		template<typename U>
+		static inline constexpr TVector3<U> ONE = TVector3<U>(U(1), U(1), U(1));
 
 		/**
 		 * @brief Left vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> LEFT = TVector3(T(-1), T(0), T(0));
+		template<typename U>
+		static inline constexpr TVector3<U> LEFT = TVector3<U>(U(-1), U(0), U(0));
 
 		/**
 		 * @brief Right vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> RIGHT = TVector3(T(1), T(0), T(0));
+		template<typename U>
+		static inline constexpr TVector3<U> RIGHT = TVector3<U>(U(1), U(0), U(0));
 
 		/**
 		 * @brief Up vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> UP = TVector3(T(0), T(1), T(0));
+		template<typename U>
+		static inline constexpr TVector3<U> UP = TVector3<U>(U(0), U(1), U(0));
 
 		/**
 		 * @brief Down vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> DOWN = TVector3(T(0), T(-1), T(0));
+		template<typename U>
+		static inline constexpr TVector3<U> DOWN = TVector3<U>(U(0), U(-1), U(0));
 
 		/**
 		 * @brief Forward vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> FORWARD = TVector3(T(0), T(0), T(1));
+		template<typename U>
+		static inline constexpr TVector3<U> FORWARD = TVector3<U>(U(0), U(0), U(1));
 
 		/**
 		 * @brief Backward vector.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> BACKWARD = TVector3(T(0), T(0), T(-1));
+		template<typename U>
+		static inline constexpr TVector3<U> BACKWARD = TVector3<U>(U(0), U(0), U(-1));
 
 		/**
 		 * @brief Vector with all components set to positive infinity.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> VEC3_INFINITY = TVector3(std::numeric_limits<T>::infinity(),  std::numeric_limits<T>::infinity(),  std::numeric_limits<T>::infinity());
+		template<typename U>
+		static inline constexpr TVector3<U> VEC3_INFINITY = TVector3<U>(std::numeric_limits<U>::infinity(),  std::numeric_limits<U>::infinity(),  std::numeric_limits<U>::infinity());
 
 		/**
 		 * @brief Vector with all components set to negative infinity.
-		 * @tparam T The type of the vector components.
+		 * @tparam U The type of the vector components.
 		 */
-		template<typename T>
-		static inline constexpr TVector3<T> INFINITY_NEG = TVector3(-std::numeric_limits<T>::infinity(), -std::numeric_limits<T>::infinity(), -std::numeric_limits<T>::infinity());
+		template<typename U>
+		static inline constexpr TVector3<U> INFINITY_NEG = TVector3<U>(-std::numeric_limits<U>::infinity(), -std::numeric_limits<U>::infinity(), -std::numeric_limits<U>::infinity());
 
 		/**
 		 * @brief Checks if any component of the vector is NaN (Not a Number).
